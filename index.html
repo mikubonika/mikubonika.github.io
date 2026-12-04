@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>双男主外网_双男主剧集站点与海外平台_双男主同人社区资源</title>
+<meta name="description" content="双男主外网聚焦海外双男主剧集与同人内容，整理热播剧单、平台对比、更新动态、观影顺序与社区讨论，适合追双男主剧和同人创作的观众参考。">
+<meta name="keywords" content="双男主剧集,海外平台,同人社区,剧单整理,更新动态">
+<style>
+  :root{
+    --bg:#0e1117;
+    --bg-soft:#151b24;
+    --panel:#1a222d;
+    --panel-2:#202b38;
+    --line:#2a3644;
+    --text:#e8edf4;
+    --text-soft:#9aa9bb;
+    --text-dim:#6b7c91;
+    --accent:#5b8def;
+    --accent-2:#f0648c;
+    --accent-soft:rgba(91,141,239,.14);
+    --gold:#e7b04a;
+    --radius:12px;
+    --radius-sm:8px;
+    --shadow:0 8px 28px rgba(0,0,0,.35);
+    --maxw:1360px;
+    --sticky-h:104px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+    font-size:15px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--accent);color:#fff}
+
+  /* 吸顶公告条 + 页头 */
+  .sticky-wrap{
+    position:sticky;top:0;z-index:100;
+    background:rgba(14,17,23,.94);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .notice-bar{
+    background:linear-gradient(90deg,#1d2b45,#2a1d33);
+    border-bottom:1px solid var(--line);
+    font-size:13px;
+    color:var(--text-soft);
+  }
+  .notice-bar .in{
+    max-width:var(--maxw);margin:0 auto;padding:7px 20px;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  }
+  .notice-bar .dot{
+    width:7px;height:7px;border-radius:50%;background:var(--accent-2);
+    box-shadow:0 0 0 3px rgba(240,100,140,.2);flex:none;
+  }
+  .notice-bar b{color:var(--text);font-weight:600}
+  .notice-bar a{color:var(--accent);margin-left:auto;white-space:nowrap}
+  .notice-bar a:hover{text-decoration:underline}
+
+  header.site-head{
+    max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+    display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex:none}
+  .brand svg{width:36px;height:36px;flex:none}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.15}
+  .brand-txt strong{font-size:19px;letter-spacing:.5px}
+  .brand-txt span{font-size:11px;color:var(--text-dim);letter-spacing:1.5px}
+  nav.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+  nav.main-nav a{
+    padding:6px 11px;border-radius:7px;font-size:13.5px;color:var(--text-soft);
+    transition:.18s;white-space:nowrap;
+  }
+  nav.main-nav a:hover{background:var(--panel-2);color:var(--text)}
+  .head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+  .search-box{
+    display:flex;align-items:center;gap:6px;
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:8px;padding:5px 10px;
+  }
+  .search-box input{
+    background:transparent;border:none;outline:none;color:var(--text);
+    font-size:13px;width:130px;font-family:inherit;
+  }
+  .search-box input::placeholder{color:var(--text-dim)}
+  .search-box svg{width:15px;height:15px;color:var(--text-dim);flex:none}
+  .btn-ghost{
+    font-size:13px;padding:6px 14px;border-radius:7px;
+    border:1px solid var(--line);color:var(--text-soft);background:transparent;
+    cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* 首屏 */
+  .hero{
+    max-width:var(--maxw);margin:0 auto;padding:54px 20px 46px;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(600px 300px at 82% 20%,rgba(91,141,239,.16),transparent 70%),
+               radial-gradient(420px 260px at 12% 90%,rgba(240,100,140,.10),transparent 70%);
+  }
+  .hero-txt{position:relative;z-index:2}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:12px;letter-spacing:1px;color:var(--accent);
+    background:var(--accent-soft);border:1px solid rgba(91,141,239,.3);
+    padding:4px 12px;border-radius:20px;margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(30px,4.4vw,50px);line-height:1.18;letter-spacing:1px;
+    font-weight:800;margin-bottom:18px;
+    background:linear-gradient(100deg,#fff 20%,#9db8f0 60%,#f0a4b8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{
+    font-size:15.5px;color:var(--text-soft);max-width:520px;margin-bottom:26px;
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:8px;
+    background:linear-gradient(95deg,var(--accent),#7b6cf0);
+    color:#fff;font-size:14px;font-weight:600;
+    padding:11px 24px;border-radius:9px;
+    box-shadow:0 6px 20px rgba(91,141,239,.3);transition:.2s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(91,141,239,.42)}
+  .btn-outline{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--line);color:var(--text-soft);
+    padding:11px 22px;border-radius:9px;font-size:14px;transition:.2s;
+  }
+  .btn-outline:hover{border-color:var(--accent);color:var(--text)}
+  .hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:22px;color:#fff;line-height:1.2}
+  .hero-stats div span{font-size:12px;color:var(--text-dim)}
+
+  /* 首屏视觉 */
+  .hero-visual{position:relative;z-index:2;height:360px}
+  .hv-frame{
+    position:absolute;border-radius:14px;overflow:hidden;
+    border:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow);
+  }
+  .hv-frame img{width:100%;height:100%;object-fit:cover}
+  .hv1{width:56%;height:74%;left:0;top:8%;transform:rotate(-3deg)}
+  .hv2{width:50%;height:62%;right:2%;top:0;transform:rotate(3.5deg)}
+  .hv3{width:44%;height:52%;right:12%;bottom:0;transform:rotate(-2deg)}
+  .hv-badge{
+    position:absolute;left:8%;bottom:4%;z-index:3;
+    background:rgba(20,26,36,.92);border:1px solid var(--line);
+    border-radius:10px;padding:9px 15px;font-size:12.5px;color:var(--text-soft);
+    display:flex;align-items:center;gap:8px;backdrop-filter:blur(6px);
+  }
+  .hv-badge i{
+    width:8px;height:8px;border-radius:50%;background:#4ade80;
+    box-shadow:0 0 0 3px rgba(74,222,128,.18);
+  }
+
+  /* 布局容器 */
+  .layout{
+    max-width:var(--maxw);margin:0 auto;padding:0 20px 70px;
+    display:grid;grid-template-columns:210px minmax(0,1fr) 280px;gap:30px;
+    align-items:start;
+  }
+  .col-left,.col-right{position:sticky;top:calc(var(--sticky-h) + 16px)}
+  .main-col{min-width:0}
+
+  /* 左栏频道 */
+  .side-panel{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);padding:16px;margin-bottom:16px;
+  }
+  .side-title{
+    font-size:12px;letter-spacing:1.5px;color:var(--text-dim);
+    text-transform:uppercase;margin-bottom:12px;font-weight:600;
+  }
+  .chan-list li{margin-bottom:2px}
+  .chan-list a{
+    display:flex;align-items:center;gap:9px;
+    padding:7px 9px;border-radius:7px;font-size:13.5px;color:var(--text-soft);
+    transition:.16s;
+  }
+  .chan-list a:hover{background:var(--panel-2);color:var(--text)}
+  .chan-list a .ic{
+    width:6px;height:6px;border-radius:2px;background:var(--accent);flex:none;
+  }
+  .chan-list a:nth-child(3n) .ic{background:var(--accent-2)}
+  .chan-list a:nth-child(3n+2) .ic{background:var(--gold)}
+  .chan-count{margin-left:auto;font-size:11px;color:var(--text-dim)}
+
+  .side-note{
+    font-size:12.5px;color:var(--text-dim);line-height:1.75;
+  }
+  .side-note b{color:var(--text-soft);font-weight:600}
+
+  /* 区块通用 */
+  section.block{margin-bottom:40px;scroll-margin-top:calc(var(--sticky-h) + 16px)}
+  .sec-head{
+    display:flex;align-items:baseline;gap:12px;margin-bottom:18px;
+    padding-bottom:11px;border-bottom:1px solid var(--line);
+  }
+  .sec-head h2{
+    font-size:20px;font-weight:700;letter-spacing:.5px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .sec-head h2::before{
+    content:"";width:4px;height:18px;border-radius:2px;
+    background:linear-gradient(var(--accent),var(--accent-2));
+  }
+  .sec-head .sub{font-size:12.5px;color:var(--text-dim);margin-left:auto;white-space:nowrap}
+  .sec-head .sub a{color:var(--accent)}
+  .sec-head .sub a:hover{text-decoration:underline}
+
+  /* 概览 */
+  .overview{
+    background:var(--bg-soft);border:1px solid var(--line);
+    border-radius:var(--radius);padding:22px 24px;font-size:14.5px;
+    color:var(--text-soft);line-height:1.9;
+  }
+  .overview p+p{margin-top:12px}
+  .overview strong{color:var(--text);font-weight:600}
+  .overview .hl{color:var(--accent)}
+
+  /* 精选卡片 */
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px;
+  }
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:.2s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-3px);border-color:rgba(91,141,239,.5);box-shadow:0 12px 26px rgba(0,0,0,.35)}
+  .card-cover{position:relative;aspect-ratio:4/3;overflow:hidden}
+  .card-cover img{width:100%;height:100%;object-fit:cover;transition:.35s}
+  .card:hover .card-cover img{transform:scale(1.06)}
+  .card-type{
+    position:absolute;top:9px;left:9px;
+    font-size:11px;padding:2px 9px;border-radius:20px;
+    background:rgba(14,17,23,.82);color:var(--accent);
+    border:1px solid rgba(91,141,239,.35);backdrop-filter:blur(4px);
+  }
+  .card-hot{
+    position:absolute;bottom:9px;right:9px;font-size:11px;
+    color:#fff;background:rgba(240,100,140,.85);padding:2px 8px;border-radius:5px;
+  }
+  .card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:15px;font-weight:600;margin-bottom:6px;line-height:1.4}
+  .card-body p{font-size:12.8px;color:var(--text-soft);line-height:1.65;flex:1}
+  .card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .card-tags span{
+    font-size:11px;color:var(--text-dim);background:var(--panel-2);
+    padding:2px 8px;border-radius:4px;
+  }
+  .card-meta{
+    display:flex;justify-content:space-between;align-items:center;
+    margin-top:11px;padding-top:10px;border-top:1px dashed var(--line);
+    font-size:11.5px;color:var(--text-dim);
+  }
+  .card-meta .score{color:var(--gold);font-weight:600}
+
+  /* 更新动态 */
+  .update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .update-item{
+    display:flex;gap:14px;padding:13px 18px;align-items:flex-start;
+    border-bottom:1px solid var(--line);transition:.16s;
+  }
+  .update-item:last-child{border-bottom:none}
+  .update-item:hover{background:var(--panel-2)}
+  .u-time{
+    font-size:11.5px;color:var(--accent);flex:none;width:74px;
+    font-variant-numeric:tabular-nums;padding-top:2px;
+  }
+  .u-main{flex:1;min-width:0}
+  .u-main strong{font-size:14px;font-weight:600;display:block;margin-bottom:2px}
+  .u-main span{font-size:12.5px;color:var(--text-soft)}
+  .u-tag{
+    font-size:11px;flex:none;padding:2px 8px;border-radius:4px;
+    background:var(--accent-soft);color:var(--accent);
+  }
+  .u-tag.new{background:rgba(240,100,140,.15);color:var(--accent-2)}
+
+  /* 分类入口 */
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .cat-item{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:15px 14px;transition:.18s;display:block;
+  }
+  .cat-item:hover{border-color:var(--accent);background:var(--panel-2)}
+  .cat-item strong{font-size:14.5px;display:block;margin-bottom:4px}
+  .cat-item span{font-size:12px;color:var(--text-dim)}
+  .cat-item .num{
+    font-size:11px;color:var(--accent);margin-top:7px;display:block;
+  }
+
+  /* 深度解析 */
+  .deep{
+    background:var(--bg-soft);border:1px solid var(--line);
+    border-radius:var(--radius);padding:26px 28px;
+  }
+  .deep h3{
+    font-size:16.5px;font-weight:700;margin:22px 0 10px;
+    color:#fff;display:flex;align-items:center;gap:9px;
+  }
+  .deep h3:first-child{margin-top:0}
+  .deep h3::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+  .deep p{font-size:14.3px;color:var(--text-soft);line-height:1.9;margin-bottom:10px}
+  .deep ul{margin:6px 0 12px 4px}
+  .deep li{
+    font-size:14px;color:var(--text-soft);line-height:1.9;
+    padding-left:18px;position:relative;
+  }
+  .deep li::before{
+    content:"";position:absolute;left:2px;top:12px;
+    width:5px;height:5px;border-radius:1px;background:var(--accent-2);
+  }
+  .deep strong{color:var(--text);font-weight:600}
+
+  /* 体验指南 步骤 */
+  .steps{display:flex;flex-direction:column;gap:0;position:relative}
+  .step{
+    display:flex;gap:16px;padding-bottom:22px;position:relative;
+  }
+  .step:last-child{padding-bottom:0}
+  .step::before{
+    content:"";position:absolute;left:16px;top:34px;bottom:0;width:2px;
+    background:linear-gradient(var(--line),transparent);
+  }
+  .step:last-child::before{display:none}
+  .step-num{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:var(--accent-soft);border:1px solid rgba(91,141,239,.35);
+    color:var(--accent);font-weight:700;font-size:14px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .step-body h4{font-size:14.5px;font-weight:600;margin-bottom:5px}
+  .step-body p{font-size:13.5px;color:var(--text-soft);line-height:1.8}
+
+  /* 对照面板 */
+  .compare{
+    display:grid;grid-template-columns:1fr 1fr;gap:0;
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  }
+  .compare>div{padding:18px 20px}
+  .compare .c-a{background:var(--panel)}
+  .compare .c-b{background:var(--panel-2);border-left:1px solid var(--line)}
+  .compare h4{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .compare h4 i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .compare .c-b h4 i{background:var(--accent-2)}
+  .compare ul li{
+    font-size:13px;color:var(--text-soft);line-height:1.9;
+    padding-left:14px;position:relative;
+  }
+  .compare ul li::before{
+    content:"·";position:absolute;left:2px;color:var(--text-dim);font-weight:700;
+  }
+
+  /* FAQ */
+  .faq-list{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  details.faq{border-bottom:1px solid var(--line)}
+  details.faq:last-child{border-bottom:none}
+  details.faq summary{
+    padding:15px 20px;font-size:14.5px;font-weight:600;cursor:pointer;
+    list-style:none;display:flex;align-items:center;gap:10px;transition:.16s;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::before{
+    content:"+";font-size:17px;color:var(--accent);font-weight:400;
+    width:16px;flex:none;
+  }
+  details.faq[open] summary::before{content:"−"}
+  details.faq summary:hover{background:var(--panel-2)}
+  details.faq .faq-a{
+    padding:0 20px 17px 46px;font-size:13.8px;color:var(--text-soft);line-height:1.85;
+  }
+
+  /* 评论 */
+  .comment-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .comment{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:10px;padding:13px 15px;
+  }
+  .c-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+  .avatar{
+    width:26px;height:26px;border-radius:50%;flex:none;
+    display:flex;align-items:center;justify-content:center;
+    font-size:11px;font-weight:700;color:#fff;
+  }
+  .c-name{font-size:12.8px;font-weight:600;color:var(--text)}
+  .c-time{font-size:11px;color:var(--text-dim);margin-left:auto}
+  .comment p{font-size:12.8px;color:var(--text-soft);line-height:1.75}
+  .comment p b{color:var(--accent);font-weight:600}
+
+  /* 相关资讯 */
+  .news-list{display:flex;flex-direction:column;gap:12px}
+  .news-item{
+    display:flex;gap:15px;background:var(--panel);border:1px solid var(--line);
+    border-radius:10px;padding:12px 15px;transition:.18s;
+  }
+  .news-item:hover{border-color:rgba(91,141,239,.45)}
+  .news-thumb{width:96px;height:70px;border-radius:7px;overflow:hidden;flex:none}
+  .news-thumb img{width:100%;height:100%;object-fit:cover}
+  .news-body{min-width:0}
+  .news-body h4{font-size:14px;font-weight:600;margin-bottom:4px;line-height:1.45}
+  .news-body p{font-size:12.5px;color:var(--text-soft);line-height:1.6}
+  .news-date{font-size:11px;color:var(--text-dim);margin-top:5px;display:block}
+
+  /* 相关推荐 标签 */
+  .tag-index{display:flex;flex-wrap:wrap;gap:9px}
+  .tag-index a{
+    font-size:13px;padding:7px 15px;border-radius:20px;
+    background:var(--panel);border:1px solid var(--line);color:var(--text-soft);
+    transition:.18s;
+  }
+  .tag-index a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+
+  /* 榜单 */
+  .rank-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .rank-item{
+    display:flex;align-items:center;gap:13px;padding:11px 17px;
+    border-bottom:1px solid var(--line);transition:.16s;
+  }
+  .rank-item:last-child{border-bottom:none}
+  .rank-item:hover{background:var(--panel-2)}
+  .rank-no{
+    width:22px;font-size:14px;font-weight:800;color:var(--text-dim);flex:none;
+    font-style:italic;text-align:center;
+  }
+  .rank-item:nth-child(1) .rank-no{color:#f0648c}
+  .rank-item:nth-child(2) .rank-no{color:#e7b04a}
+  .rank-item:nth-child(3) .rank-no{color:#5b8def}
+  .rank-name{font-size:13.8px;font-weight:600;flex:1;min-width:0}
+  .rank-name span{display:block;font-size:11.5px;color:var(--text-dim);font-weight:400}
+  .rank-bar{width:80px;height:5px;background:var(--panel-2);border-radius:3px;overflow:hidden;flex:none}
+  .rank-bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+
+  /* 右栏 */
+  .right-card{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);padding:16px;margin-bottom:16px;
+  }
+  .right-card h3{
+    font-size:13.5px;font-weight:700;margin-bottom:12px;
+    display:flex;align-items:center;gap:8px;
+  }
+  .right-card h3::before{
+    content:"";width:3px;height:14px;border-radius:2px;background:var(--accent-2);
+  }
+  .hot-list li{
+    display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line);
+    font-size:13px;align-items:baseline;
+  }
+  .hot-list li:last-child{border-bottom:none}
+  .hot-list .n{
+    font-size:11px;font-weight:700;color:var(--text-dim);width:16px;flex:none;
+  }
+  .hot-list li:nth-child(-n+3) .n{color:var(--accent-2)}
+  .hot-list a{flex:1;min-width:0;line-height:1.5;color:var(--text-soft);transition:.15s}
+  .hot-list a:hover{color:var(--accent)}
+  .hot-list .v{font-size:10.5px;color:var(--text-dim);flex:none}
+
+  .timeline{position:relative;padding-left:16px}
+  .timeline::before{
+    content:"";position:absolute;left:3px;top:4px;bottom:4px;width:1px;background:var(--line);
+  }
+  .tl-item{position:relative;padding-bottom:14px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{
+    content:"";position:absolute;left:-16px;top:6px;
+    width:7px;height:7px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 0 3px var(--bg);
+  }
+  .tl-item time{font-size:11px;color:var(--accent);display:block}
+  .tl-item p{font-size:12.5px;color:var(--text-soft);line-height:1.6;margin-top:2px}
+
+  /* 页尾 */
+  footer.site-foot{
+    border-top:1px solid var(--line);background:var(--bg-soft);
+    padding:44px 20px 26px;
+  }
+  .foot-in{max-width:var(--maxw);margin:0 auto}
+  .foot-top{
+    display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;
+    padding-bottom:30px;border-bottom:1px solid var(--line);
+  }
+  .foot-brand .brand{margin-bottom:13px}
+  .foot-brand p{font-size:13px;color:var(--text-dim);line-height:1.8;max-width:300px}
+  .foot-col h4{font-size:13px;font-weight:600;margin-bottom:12px;color:var(--text)}
+  .foot-col li{margin-bottom:7px}
+  .foot-col a{font-size:12.8px;color:var(--text-soft);transition:.15s}
+  .foot-col a:hover{color:var(--accent)}
+  .foot-bottom{
+    padding-top:20px;display:flex;justify-content:space-between;gap:16px;
+    flex-wrap:wrap;font-size:12px;color:var(--text-dim);
+  }
+  .foot-bottom a{color:var(--text-dim)}
+  .foot-bottom a:hover{color:var(--accent)}
+
+  .search-feedback{
+    display:none;font-size:13px;color:var(--text-soft);
+    background:var(--panel-2);border:1px solid var(--line);
+    border-radius:8px;padding:10px 14px;margin-bottom:16px;
+  }
+  .search-feedback.on{display:block}
+  .search-feedback b{color:var(--accent-2)}
+
+  /* 响应式 */
+  @media(max-width:1024px){
+    :root{--sticky-h:100px}
+    .layout{grid-template-columns:1fr 280px;gap:24px}
+    .col-left{display:none}
+    .hero{grid-template-columns:1fr;gap:30px;padding-top:38px}
+    .hero-visual{height:280px;max-width:520px}
+    .comment-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:820px){
+    .layout{grid-template-columns:1fr}
+    .col-right{position:static;order:2;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .right-card{margin-bottom:0}
+    .foot-top{grid-template-columns:1fr 1fr;gap:26px}
+    .compare{grid-template-columns:1fr}
+    .compare .c-b{border-left:none;border-top:1px solid var(--line)}
+  }
+  @media(max-width:740px){
+    :root{--sticky-h:96px}
+    .notice-bar .in{padding:6px 14px;font-size:12px}
+    .notice-bar a{display:none}
+    header.site-head{padding:10px 14px;gap:12px}
+    nav.main-nav{order:3;width:100%;margin-left:0;gap:2px;overflow-x:auto;padding-bottom:2px}
+    nav.main-nav a{font-size:12.5px;padding:5px 8px}
+    .head-tools{margin-left:auto}
+    .search-box input{width:96px}
+    .hero{padding:30px 14px 34px}
+    .hero h1{font-size:30px}
+    .hero-visual{height:230px}
+    .hv-badge{font-size:11px;padding:7px 11px}
+    .layout{padding:0 14px 50px}
+    .col-right{grid-template-columns:1fr}
+    .card-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+    .card-body h3{font-size:14px}
+    .card-body p{font-size:12px}
+    .cat-grid{grid-template-columns:1fr 1fr}
+    .comment-grid{grid-template-columns:1fr}
+    .update-item{padding:11px 13px;gap:10px}
+    .u-time{width:60px;font-size:10.5px}
+    .deep{padding:20px 17px}
+    .news-thumb{width:76px;height:58px}
+    .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+    .foot-brand{grid-column:1/-1}
+    section.block{margin-bottom:32px}
+    .sec-head h2{font-size:17.5px}
+    .sec-head .sub{display:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="notice-bar">
+    <div class="in">
+      <span class="dot"></span>
+      <b>本周新增 14 部双男主剧集条目</b>
+      <span>《夜航信号》第二季定档 12 月 12 日海外平台首播</span>
+      <a href="#updates">查看更新动态 →</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <a class="brand" href="#top" aria-label="双男主外网首页">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="#1a222d" stroke="#5b8def" stroke-width="1.6"/>
+        <path d="M13 12v16M27 12v16" stroke="#5b8def" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M13 20h14" stroke="#f0648c" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="2.6" fill="#0e1117" stroke="#e7b04a" stroke-width="1.5"/>
+      </svg>
+      <span class="brand-txt">
+        <strong>双男主外网</strong>
+        <span>SHUANG NAN ZHU · GLOBAL</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选剧单</a>
+      <a href="#updates">更新动态</a>
+      <a href="#cats">分类导航</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3" stroke-linecap="round"/></svg>
+        <input type="search" id="siteSearch" placeholder="搜索剧名 / 平台" aria-label="站内搜索">
+      </div>
+      <button class="btn-ghost" type="button" onclick="document.getElementById('picks').scrollIntoView({behavior:'smooth'})">收藏夹</button>
+    </div>
+  </header>
+</div>
+
+<a id="top"></a>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="hero-txt">
+    <span class="hero-tag">海外双男主 · 剧集与同人内容索引</span>
+    <h1>双男主外网</h1>
+    <p class="lead">
+      收录日韩泰英美与东南亚流媒体平台上的双男主剧集、剧场版与同人衍生内容。按平台、题材、更新节奏整理条目，附评分、热度与观影顺序建议，方便判断下一部从哪里开始。
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#picks">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3l14 9-14 9V3z" stroke-linejoin="round"/></svg>
+        浏览精选剧单
+      </a>
+      <a class="btn-outline" href="#guide">第一次看从哪部开始</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>386</strong><span>在录剧集条目</span></div>
+      <div><strong>27</strong><span>覆盖海外平台</span></div>
+      <div><strong>14</strong><span>本周新增</span></div>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hv-frame hv1"><img src="https://picsum.photos/seed/snz-yehang01/400/600" width="400" height="600" alt="夜航信号双男主剧集竖版海报" loading="lazy"></div>
+    <div class="hv-frame hv2"><img src="https://picsum.photos/seed/snz-haiwai02/400/300" width="400" height="300" alt="海外平台双男主剧集剧照" loading="lazy"></div>
+    <div class="hv-frame hv3"><img src="https://picsum.photos/seed/snz-tongren03/400/300" width="400" height="300" alt="双男主同人插画场景" loading="lazy"></div>
+    <div class="hv-badge"><i></i>《夜航信号》S2 已开分 8.9</div>
+  </div>
+</section>
+
+<!-- 三栏布局 -->
+<div class="layout">
+
+  <!-- 左栏频道 -->
+  <aside class="col-left">
+    <div class="side-panel">
+      <div class="side-title">频道索引</div>
+      <ul class="chan-list">
+        <li><a href="#cats"><span class="ic"></span>都市悬疑<span class="chan-count">64</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>校园青春<span class="chan-count">52</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>古装奇幻<span class="chan-count">38</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>律政职场<span class="chan-count">29</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>医疗救援<span class="chan-count">21</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>运动热血<span class="chan-count">33</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>犯罪谍战<span class="chan-count">41</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>治愈日常<span class="chan-count">47</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>剧场版与番外<span class="chan-count">26</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>同人衍生<span class="chan-count">55</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>平台独家<span class="chan-count">18</span></a></li>
+        <li><a href="#cats"><span class="ic"></span>待播定档<span class="chan-count">31</span></a></li>
+      </ul>
+    </div>
+    <div class="side-panel">
+      <div class="side-title">收录说明</div>
+      <p class="side-note">
+        条目以<b>海外正版平台</b>上线信息为准，评分采集自公开观众打分与社区讨论热度。<b>同人衍生</b>单独标注来源，与正剧区分。
+      </p>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-col">
+
+    <div class="search-feedback" id="searchFeedback"></div>
+
+    <!-- 1 领域概览 -->
+    <section class="block" id="overview">
+      <div class="sec-head">
+        <h2>双男主外网领域概览</h2>
+        <span class="sub">2026 年 12 月更新</span>
+      </div>
+      <div class="overview">
+        <p>
+          <strong>双男主外网</strong>指的是以两位男性角色关系为核心叙事、在海外流媒体与电视台播出的剧集内容生态。按题材大致分为五个方向：<span class="hl">都市悬疑</span>（如《夜航信号》《雾港档案》）、<span class="hl">校园青春</span>（如《夏日方程式》《第八节课》）、<span class="hl">古装奇幻</span>（如《双月录》《玄门引》）、<span class="hl">律政职场</span>与<span class="hl">医疗救援</span>这类行业剧，以及运动热血方向。
+        </p>
+        <p>
+          平台分布上，日韩内容多集中在本地流媒体与 Netflix 同步，泰剧以 GMM25、One31 为主，英美线则常见于 Netflix、Prime Video 与 BBC iPlayer。当前值得关注的动向是：<strong>双男主剧集</strong>的更新节奏从周更两集转向一次性放全集，观众更依赖剧单与评分判断是否入坑；同时剧场版与番外篇数量明显增加，形成“正剧 + 特别篇”的消费结构。
+        </p>
+        <p>
+          同人衍生内容在同人社区与 AO3 等平台持续活跃，与正剧形成互补。判断一部作品是否值得投入时间，通常看三点：<strong>主角关系的推进方式</strong>、每集信息密度，以及是否有稳定的字幕与正版渠道。
+        </p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="block" id="picks">
+      <div class="sec-head">
+        <h2>精选剧集推荐</h2>
+        <span class="sub">按热度与口碑综合排序</span>
+      </div>
+      <div class="card-grid" id="pickGrid">
+
+        <article class="card" data-title="夜航信号 都市悬疑">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-yehang11/400/300" width="400" height="300" alt="夜航信号剧集海报" loading="lazy">
+            <span class="card-type">都市悬疑</span>
+            <span class="card-hot">热度 9.6</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航信号</h3>
+            <p>深夜电台主持人与刑警联手追查连环失踪案，双线叙事每集互换视角，第二季已开分 8.9。</p>
+            <div class="card-tags"><span>双线叙事</span><span>韩剧</span><span>周更两集</span></div>
+            <div class="card-meta"><span class="score">★ 8.9</span><span>Netflix 同步</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="夏日方程式 校园青春">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-xiari12/400/300" width="400" height="300" alt="夏日方程式剧照" loading="lazy">
+            <span class="card-type">校园青春</span>
+            <span class="card-hot">热度 9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日方程式</h3>
+            <p>游泳部王牌与新转学生的三年高中线，节奏舒缓，重点在训练与日常，适合喜欢慢热的观众。</p>
+            <div class="card-tags"><span>运动热血</span><span>泰剧</span><span>全集放送</span></div>
+            <div class="card-meta"><span class="score">★ 8.7</span><span>GMM25</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="雾港档案 犯罪谍战">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-wugang13/400/300" width="400" height="300" alt="雾港档案剧集封面" loading="lazy">
+            <span class="card-type">犯罪谍战</span>
+            <span class="card-hot">热度 9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>港口缉私组两名调查员在旧案卷宗里发现同一枚指纹，案件线密集，每集结尾留钩子。</p>
+            <div class="card-tags"><span>案件单元</span><span>英剧</span><span>共 8 集</span></div>
+            <div class="card-meta"><span class="score">★ 8.8</span><span>BBC iPlayer</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="双月录 古装奇幻">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-shuangyue14/400/300" width="400" height="300" alt="双月录古装剧照" loading="lazy">
+            <span class="card-type">古装奇幻</span>
+            <span class="card-hot">热度 9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>双月录</h3>
+            <p>架空王朝里两名质子被卷入夺嫡之争，服化道参考宋制，打戏为实拍，世界观铺垫扎实。</p>
+            <div class="card-tags"><span>权谋</span><span>华语海外发行</span><span>40 集</span></div>
+            <div class="card-meta"><span class="score">★ 8.5</span><span>Viki 字幕版</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="第八节课 校园青春">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-dibajie15/400/300" width="400" height="300" alt="第八节课剧照" loading="lazy">
+            <span class="card-type">校园青春</span>
+            <span class="card-hot">热度 8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>第八节课</h3>
+            <p>补习班同桌从竞争到并肩，台词密度高，配角线完整，被视为近年校园双男主的口碑作。</p>
+            <div class="card-tags"><span>日常治愈</span><span>日剧</span><span>共 10 集</span></div>
+            <div class="card-meta"><span class="score">★ 8.6</span><span>Prime Video</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="玄门引 古装奇幻">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-xuanmen16/400/300" width="400" height="300" alt="玄门引剧集海报" loading="lazy">
+            <span class="card-type">古装奇幻</span>
+            <span class="card-hot">热度 8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>玄门引</h3>
+            <p>捉妖师与书生的单元式除妖路线，每两集一个完整案件，适合碎片化观看。</p>
+            <div class="card-tags"><span>单元剧</span><span>华语海外发行</span><span>36 集</span></div>
+            <div class="card-meta"><span class="score">★ 8.2</span><span>YouTube 官方频道</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="白塔急诊 医疗救援">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-baita17/400/300" width="400" height="300" alt="白塔急诊医疗剧照" loading="lazy">
+            <span class="card-type">医疗救援</span>
+            <span class="card-hot">热度 8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>白塔急诊</h3>
+            <p>急诊科主治与住院医的师徒线，手术场面专业度高，医疗顾问参与剧本，节奏紧凑。</p>
+            <div class="card-tags"><span>行业剧</span><span>韩剧</span><span>周更</span></div>
+            <div class="card-meta"><span class="score">★ 8.4</span><span>Disney+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-title="无声证人 律政职场">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/snz-wusheng18/400/300" width="400" height="300" alt="无声证人律政剧照" loading="lazy">
+            <span class="card-type">律政职场</span>
+            <span class="card-hot">热度 8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证人</h3>
+            <p>公设辩护人与检察官在旧案重审中立场对立，庭辩戏占比高，案件改编自公开判例。</p>
+            <div class="card-tags"><span>庭辩</span><span>日剧</span><span>共 9 集</span></div>
+            <div class="card-meta"><span class="score">★ 8.3</span><span>Netflix</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="block" id="updates">
+      <div class="sec-head">
+        <h2>最新更新与热播动态</h2>
+        <span class="sub">12 月 3 日整理</span>
+      </div>
+      <ul class="update-list">
+        <li class="update-item">
+          <span class="u-time">12-03</span>
+          <div class="u-main"><strong>《夜航信号》第二季第 4 集上线</strong><span>电台线揭开旧录音带来源，刑警线同步推进到 2009 年旧案。</span></div>
+          <span class="u-tag new">新集</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">12-03</span>
+          <div class="u-main"><strong>《夏日方程式》宣布一次性放出全集</strong><span>平台由周更改为 12 月 8 日全集上线，共 12 集。</span></div>
+          <span class="u-tag">定档</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">12-02</span>
+          <div class="u-main"><strong>《雾港档案》续订第三季</strong><span>制作方确认原班人马回归，预计 2027 年秋季开拍。</span></div>
+          <span class="u-tag">续订</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">12-02</span>
+          <div class="u-main"><strong>《双月录》海外字幕版更新至第 24 集</strong><span>Viki 平台新增粤语与西班牙语字幕轨。</span></div>
+          <span class="u-tag">字幕</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">12-01</span>
+          <div class="u-main"><strong>《第八节课》特别篇预告释出</strong><span>聚焦毕业后的三年，片长 45 分钟，12 月 20 日上线。</span></div>
+          <span class="u-tag new">预告</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">12-01</span>
+          <div class="u-main"><strong>《玄门引》第二单元开播</strong><span>新案件「纸灯案」上线，单元主角更换为原著支线人物。</span></div>
+          <span class="u-tag">开播</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">11-30</span>
+          <div class="u-main"><strong>《白塔急诊》播出第 10 集</strong><span>急诊楼停电事件，双主角首次在手术室外正面冲突。</span></div>
+          <span class="u-tag">新集</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">11-30</span>
+          <div class="u-main"><strong>《无声证人》上线导演剪辑版</strong><span>新增两场庭前沟通戏，总时长增加 18 分钟。</span></div>
+          <span class="u-tag">版本</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">11-29</span>
+          <div class="u-main"><strong>《雾港档案》原声带上架流媒体</strong><span>共 14 首，含两首未在正片使用的配乐。</span></div>
+          <span class="u-tag">周边</span>
+        </li>
+        <li class="update-item">
+          <span class="u-time">11-28</span>
+          <div class="u-main"><strong>《夜航信号》广播剧番外开更</strong><span>以电台节目形式呈现，每周一期，共 6 期。</span></div>
+          <span class="u-tag new">番外</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="block" id="cats">
+      <div class="sec-head">
+        <h2>题材分类入口</h2>
+        <span class="sub">按类型筛选</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#picks"><strong>都市悬疑</strong><span>案件推进与双线叙事</span><span class="num">64 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>校园青春</strong><span>成长线与日常感</span><span class="num">52 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>古装奇幻</strong><span>权谋与世界观搭建</span><span class="num">38 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>律政职场</strong><span>庭辩与案件改编</span><span class="num">29 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>医疗救援</strong><span>行业细节与师徒线</span><span class="num">21 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>运动热血</strong><span>训练线与赛事节奏</span><span class="num">33 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>犯罪谍战</strong><span>单元案件与长线伏笔</span><span class="num">41 部条目</span></a>
+        <a class="cat-item" href="#picks"><strong>剧场版与番外</strong><span>正剧延伸的特别篇</span><span class="num">26 部条目</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="block" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：类型差异与判断维度</h2>
+      </div>
+      <div class="deep">
+        <h3>单元剧与连续剧：两种消费结构</h3>
+        <p>
+          <strong>双男主外网</strong>条目里，单元剧与连续剧的观看成本差别很大。单元剧如《玄门引》每两集一个完整案件，中断观看不影响理解，适合通勤或碎片时间；连续剧如《夜航信号》《雾港档案》则依赖长线伏笔，漏看一集容易丢失线索，更适合集中连看。
+        </p>
+        <p>判断方法很简单：看简介里是否出现「每集独立案件」「单元式」这类描述，或观察前两集是否在结尾解决主要矛盾。单元剧的信息回收周期短，连续剧的回收周期长，这直接决定你该不该囤剧。</p>
+
+        <h3>行业剧的专业度差异</h3>
+        <p>律政与医疗是双男主剧集里最容易「挂羊头」的两类。真正下功夫的作品会请专业顾问，庭辩流程、手术步骤经得起推敲，例如《无声证人》的庭前沟通戏与《白塔急诊》的急诊分诊流程。反之，部分作品把行业当背景板，主线仍是情感戏。</p>
+        <ul>
+          <li><strong>看顾问名单</strong>：片尾字幕是否列出医疗、法律顾问。</li>
+          <li><strong>看术语密度</strong>：前两集是否出现具体流程名词，而不是笼统带过。</li>
+          <li><strong>看冲突来源</strong>：矛盾是否来自专业判断分歧，还是单纯误会。</li>
+        </ul>
+
+        <h3>古装与校园：节奏的两极</h3>
+        <p>古装奇幻如《双月录》需要世界观铺垫，前六集往往节奏偏慢，观众要有耐心；校园青春如《第八节课》《夏日方程式》则相反，第一集就进入关系建立，几乎没有门槛。选择时先确认自己能接受多长的铺垫期，再决定从哪一类进入。</p>
+
+        <h3>评分怎么读才不失真</h3>
+        <p>海外平台的评分受地区观众结构影响明显。同一部剧在不同平台的分数可能差 0.6 以上，尤其泰剧在本地平台与海外平台的口碑差异较大。建议同时看三个指标：<strong>开分时间</strong>（开播一周内的分数波动大）、<strong>评分人数</strong>（少于 500 人的分数参考价值低）、<strong>分集评分曲线</strong>（中段掉分通常意味着注水）。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="block" id="guide">
+      <div class="sec-head">
+        <h2>观影路径与消费顺序</h2>
+        <span class="sub">第一次接触双男主外网的建议</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h4>先确定你能接受的节奏</h4>
+            <p>想要立刻入戏，从校园青春或单元剧开始；愿意投入铺垫时间，再考虑古装奇幻与连续悬疑。节奏判断比题材偏好更影响体验。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h4>看前两集再决定是否继续</h4>
+            <p>双男主剧集的关系建立通常在前两集完成。如果两集后仍无法记住两位主角的名字与动机，继续看的性价比不高。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h4>确认正版渠道与字幕情况</h4>
+            <p>优先选择有官方字幕的平台上，避免中途断更或字幕错译影响理解。海外平台常分地区上架，需确认所在区域可看。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h4>比较同类型的三部再决定追哪部</h4>
+            <p>同题材往往同期上线多部，横向比较评分人数、分集曲线与更新方式，比单看总分更可靠。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="compare" style="margin-top:24px">
+        <div class="c-a">
+          <h4><i></i>周更剧：适合追更型观众</h4>
+          <ul>
+            <li>每周固定节奏，讨论热度集中</li>
+            <li>社区讨论与同人产出同步发酵</li>
+            <li>中断风险高，需注意档期调整</li>
+            <li>适合时间零散、喜欢边看边聊</li>
+          </ul>
+        </div>
+        <div class="c-b">
+          <h4><i></i>全集放送：适合连看型观众</h4>
+          <ul>
+            <li>一次性看完，剧情连贯不割裂</li>
+            <li>不受更新节奏与断更影响</li>
+            <li>讨论热度集中在前两周</li>
+            <li>适合周末集中补剧</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="block" id="faq">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <span class="sub">围绕类型与选择</span>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>双男主剧集一般多久更新一次？</summary>
+          <div class="faq-a">韩剧多为每周两集（分两晚播出），泰剧常见每周一集，日剧多为每周一集共 9 至 11 集。近年部分平台改为一次性放出全集，尤其是中小成本作品。追更前先看条目页的更新方式标注。</div>
+        </details>
+        <details class="faq">
+          <summary>单元剧和连续剧有什么区别，该怎么选？</summary>
+          <div class="faq-a">单元剧每集或每两集解决一个独立案件，漏看影响小；连续剧依赖长线伏笔，需要按顺序看。时间零散选单元剧，愿意集中投入选连续剧。前两集是否解决主要矛盾，是最直接的判断信号。</div>
+        </details>
+        <details class="faq">
+          <summary>第一次接触双男主外网，从哪部开始看比较好？</summary>
+          <div class="faq-a">建议从《第八节课》或《夏日方程式》入手，节奏明快、门槛低、集数不多。如果偏好悬疑，可从《雾港档案》第一季开始，案件单元清晰，对连续观看要求不高。</div>
+        </details>
+        <details class="faq">
+          <summary>双男主剧集的评分标准通常看哪些指标？</summary>
+          <div class="faq-a">主要看三项：开分后一周的稳定分数、评分人数是否超过 500、分集评分曲线是否中段明显下滑。单看总分容易被开播初期的高分或粉丝集中打分影响。</div>
+        </details>
+        <details class="faq">
+          <summary>海外平台的字幕版本差异大吗？</summary>
+          <div class="faq-a">差异明显。官方字幕通常更准确，但部分平台只有英语轨；第三方字幕质量参差。古装剧的官职、称谓翻译差异尤其大，建议优先选有官方多语字幕的版本。</div>
+        </details>
+        <details class="faq">
+          <summary>同人衍生内容和正剧的关系是什么？</summary>
+          <div class="faq-a">同人衍生以正剧角色与世界观为基础进行二次创作，常见于同人社区与 AO3 等平台，与官方剧情无直接关联。阅读前注意标注的设定与时间线，避免与正剧情节混淆。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="block" id="comments">
+      <div class="sec-head">
+        <h2>观众短评</h2>
+        <span class="sub">来自社区讨论</span>
+      </div>
+      <div class="comment-grid">
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#5b8def">林</span><span class="c-name">林间电台</span><span class="c-time">12-03</span></div>
+          <p>《夜航信号》第二季的录音带线索埋得比第一季深，<b>第 4 集</b>那段交叉剪辑值得回看两遍。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#f0648c">苏</span><span class="c-name">苏打汽水</span><span class="c-time">12-03</span></div>
+          <p>《夏日方程式》改成全集放出有点可惜，周更的时候讨论区每晚都在猜剧情。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#e7b04a">陈</span><span class="c-name">陈年旧卷</span><span class="c-time">12-02</span></div>
+          <p>《雾港档案》续订第三季是今年最好的消息，案件单元写得比多数同类扎实。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#7b6cf0">周</span><span class="c-name">周末补剧</span><span class="c-time">12-02</span></div>
+          <p>《双月录》前六集确实慢，但服化道是真的用心，宋制参考看得很舒服。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#4ade80">何</span><span class="c-name">何以为家</span><span class="c-time">12-01</span></div>
+          <p>《第八节课》特别篇要是能补完毕业后的线就好了，正片结尾留白太多。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#5b8def">许</span><span class="c-name">许愿池边</span><span class="c-time">12-01</span></div>
+          <p>《玄门引》第二单元换了主角，一开始不太适应，看了两集发现节奏更紧凑了。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#f0648c">叶</span><span class="c-name">叶落无声</span><span class="c-time">11-30</span></div>
+          <p>《白塔急诊》第 10 集停电那场戏拍得克制，没有过度煽情，反而是加分项。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#e7b04a">吴</span><span class="c-name">吴钩霜雪</span><span class="c-time">11-30</span></div>
+          <p>《无声证人》导演剪辑版新增的庭前戏其实很关键，正片里剪掉太可惜。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#7b6cf0">郑</span><span class="c-name">郑在听歌</span><span class="c-time">11-29</span></div>
+          <p>《雾港档案》原声带里那两首未使用的配乐，反而比正片用到的更耐听。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#4ade80">冯</span><span class="c-name">冯虚御风</span><span class="c-time">11-29</span></div>
+          <p>《夜航信号》广播剧番外形式挺新鲜，但信息量不如正片，当睡前节目听刚好。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#5b8def">褚</span><span class="c-name">褚墨</span><span class="c-time">11-28</span></div>
+          <p>泰剧的更新节奏真的考验耐心，一周一集追起来太慢，还是等完结再看。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="avatar" style="background:#f0648c">卫</span><span class="c-name">卫子夫</span><span class="c-time">11-28</span></div>
+          <p>日剧集数短是优势，一个周末就能补完《第八节课》，不会拖到失去兴趣。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="block" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <span class="sub">近期动态</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news21/600/400" width="600" height="400" alt="夜航信号第二季播出资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>《夜航信号》第二季开分 8.9，创该平台双男主剧集首周最高</h4>
+            <p>开播三天评分人数破万，第 4 集上线后分集评分逆势上升。</p>
+            <span class="news-date">2026-12-03</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news22/600/400" width="600" height="400" alt="夏日方程式全集放送资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>《夏日方程式》调整发行策略，12 月 8 日全集上线</h4>
+            <p>平台方称此举为配合海外档期，原定周更计划取消。</p>
+            <span class="news-date">2026-12-03</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news23/600/400" width="600" height="400" alt="雾港档案续订第三季资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>《雾港档案》确认续订第三季，原班人马 2027 年回归</h4>
+            <p>编剧团队表示第三季将回收第二季结尾留下的旧案伏笔。</p>
+            <span class="news-date">2026-12-02</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news24/600/400" width="600" height="400" alt="双月录多语字幕上线资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>《双月录》新增粤语与西班牙语字幕轨，海外覆盖扩大</h4>
+            <p>字幕更新至第 24 集，后续集数将同步上线。</p>
+            <span class="news-date">2026-12-02</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news25/600/400" width="600" height="400" alt="第八节课特别篇预告资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>《第八节课》特别篇预告释出，聚焦毕业三年后的重逢</h4>
+            <p>片长 45 分钟，12 月 20 日上线，正片配角将客串出场。</p>
+            <span class="news-date">2026-12-01</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/snz-news26/600/400" width="600" height="400" alt="同人社区年度创作报告资讯配图" loading="lazy"></div>
+          <div class="news-body">
+            <h4>同人社区年度报告：双男主衍生创作量同比增 22%</h4>
+            <p>《夜航信号》与《雾港档案》位列衍生创作数量前两位。</p>
+            <span class="news-date">2026-11-30</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block" id="related">
+      <div class="sec-head">
+        <h2>延伸方向推荐</h2>
+        <span class="sub">按内容方向索引</span>
+      </div>
+      <div class="tag-index">
+        <a href="#picks">双线叙事悬疑剧</a>
+        <a href="#picks">单元式除妖剧</a>
+        <a href="#picks">运动训练线</a>
+        <a href="#picks">庭辩类型剧</a>
+        <a href="#picks">急诊科室剧</a>
+        <a href="#picks">古装权谋群像</a>
+        <a href="#picks">校园日常治愈</a>
+        <a href="#picks">剧场版与特别篇</a>
+        <a href="#news">同人社区创作</a>
+        <a href="#guide">周更与全集对比</a>
+        <a href="#faq">海外字幕版本</a>
+        <a href="#deep">评分曲线解读</a>
+      </div>
+    </section>
+
+    <!-- 11 热门榜单 -->
+    <section class="block" id="rank">
+      <div class="sec-head">
+        <h2>本周热度榜单</h2>
+        <span class="sub">按社区讨论量与播放量综合</span>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-no">1</span>
+          <div class="rank-name">夜航信号<span>都市悬疑 · 第二季更新中</span></div>
+          <div class="rank-bar"><i style="width:96%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">2</span>
+          <div class="rank-name">双月录<span>古装奇幻 · 字幕版更新至 24 集</span></div>
+          <div class="rank-bar"><i style="width:91%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">3</span>
+          <div class="rank-name">夏日方程式<span>校园青春 · 全集定档 12-08</span></div>
+          <div class="rank-bar"><i style="width:87%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">4</span>
+          <div class="rank-name">雾港档案<span>犯罪谍战 · 第三季已续订</span></div>
+          <div class="rank-bar"><i style="width:82%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">5</span>
+          <div class="rank-name">第八节课<span>校园青春 · 特别篇预告</span></div>
+          <div class="rank-bar"><i style="width:76%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">6</span>
+          <div class="rank-name">白塔急诊<span>医疗救援 · 第 10 集播出</span></div>
+          <div class="rank-bar"><i style="width:71%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">7</span>
+          <div class="rank-name">无声证人<span>律政职场 · 导演剪辑版</span></div>
+          <div class="rank-bar"><i style="width:64%"></i></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">8</span>
+          <div class="rank-name">玄门引<span>古装奇幻 · 第二单元开播</span></div>
+          <div class="rank-bar"><i style="width:58%"></i></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右栏 -->
+  <aside class="col-right">
+    <div class="right-card">
+      <h3>今日热榜</h3>
+      <ul class="hot-list">
+        <li><span class="n">1</span><a href="#picks">夜航信号 第二季</a><span class="v">9.6</span></li>
+        <li><span class="n">2</span><a href="#picks">双月录 字幕版</a><span class="v">9.4</span></li>
+        <li><span class="n">3</span><a href="#picks">夏日方程式</a><span class="v">9.2</span></li>
+        <li><span class="n">4</span><a href="#picks">雾港档案 第三季</a><span class="v">9.1</span></li>
+        <li><span class="n">5</span><a href="#picks">第八节课 特别篇</a><span class="v">8.9</span></li>
+        <li><span class="n">6</span><a href="#picks">白塔急诊</a><span class="v">8.7</span></li>
+        <li><span class="n">7</span><a href="#picks">无声证人 剪辑版</a><span class="v">8.6</span></li>
+        <li><span class="n">8</span><a href="#picks">玄门引 纸灯案</a><span class="v">8.4</span></li>
+      </ul>
+    </div>
+
+    <div class="right-card">
+      <h3>近期时间线</h3>
+      <div class="timeline">
+        <div class="tl-item"><time>12-03</time><p>夜航信号 S2 第 4 集上线</p></div>
+        <div class="tl-item"><time>12-02</time><p>雾港档案确认续订第三季</p></div>
+        <div class="tl-item"><time>12-01</time><p>第八节课特别篇预告释出</p></div>
+        <div class="tl-item"><time>11-30</time><p>无声证人导演剪辑版上线</p></div>
+        <div class="tl-item"><time>11-28</time><p>夜航信号广播剧番外开更</p></div>
+      </div>
+    </div>
+
+    <div class="right-card">
+      <h3>平台分布</h3>
+      <p class="side-note">
+        <b>Netflix</b> · 韩剧与日剧主力<br>
+        <b>Prime Video</b> · 日剧与英美线<br>
+        <b>GMM25 / One31</b> · 泰剧首播<br>
+        <b>Viki</b> · 多语字幕与华语海外发行<br>
+        <b>BBC iPlayer</b> · 英剧犯罪线
+      </p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#1a222d" stroke="#5b8def" stroke-width="1.6"/>
+            <path d="M13 12v16M27 12v16" stroke="#5b8def" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M13 20h14" stroke="#f0648c" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="2.6" fill="#0e1117" stroke="#e7b04a" stroke-width="1.5"/>
+          </svg>
+          <span class="brand-txt"><strong>双男主外网</strong><span>SHUANG NAN ZHU · GLOBAL</span></span>
+        </a>
+        <p>海外双男主剧集与同人内容索引，按平台、题材与更新节奏整理条目，提供评分、热度与观影顺序参考。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#picks">精选剧单</a></li>
+          <li><a href="#cats">题材分类</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>观影参考</h4>
+        <ul>
+          <li><a href="#guide">观影路径</a></li>
+          <li><a href="#deep">类型解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">观众短评</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 双男主外网 · 条目信息采集自公开平台，评分与热度为示例整理值</span>
+      <span>内容仅作观影参考，版权归各出品方与平台所有</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var input = document.getElementById('siteSearch');
+    var feedback = document.getElementById('searchFeedback');
+    var grid = document.getElementById('pickGrid');
+    if(!input || !grid) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+    function run(){
+      var q = input.value.trim().toLowerCase();
+      if(!q){
+        feedback.classList.remove('on');
+        feedback.innerHTML = '';
+        cards.forEach(function(c){ c.style.display = ''; });
+        return;
+      }
+      var hit = 0;
+      cards.forEach(function(c){
+        var text = (c.getAttribute('data-title') || '') + ' ' + c.textContent.toLowerCase();
+        var ok = text.toLowerCase().indexOf(q) > -1;
+        c.style.display = ok ? '' : 'none';
+        if(ok) hit++;
+      });
+      feedback.classList.add('on');
+      if(hit === 0){
+        feedback.innerHTML = '没有找到与「<b>' + input.value.replace(/[<>&]/g,'') + '</b>」匹配的剧集条目，试试「悬疑」「校园」「泰剧」或具体剧名。';
+      }else{
+        feedback.innerHTML = '找到 <b>' + hit + '</b> 个与「' + input.value.replace(/[<>&]/g,'') + '」相关的剧集条目。';
+      }
+    }
+    input.addEventListener('input', run);
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); run(); }
+    });
+  })();
+</script>
+
+</body>
+          </html>
